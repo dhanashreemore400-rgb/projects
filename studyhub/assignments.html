@@ -1,50 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StudyHub | Assignments</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/app.js" defer></script>
-  <script src="js/assignments.js" defer></script>
-</head>
-<body>
-<div class="layout">
-<aside class="sidebar">
-  <a class="brand" href="index.html"><span>✿</span> StudyHub</a>
-  <p class="nav-label">WORKSPACE</p>
-  <nav class="nav">
-    <a class="" href="index.html">⌂ <span>Dashboard</span></a>
-    <a class="" href="tasks.html">✓ <span>My Tasks</span></a>
-    <a class="active" href="assignments.html">▤ <span>Assignments</span></a>
-    <a class="" href="timetable.html">▦ <span>Timetable</span></a>
-    <a class="" href="progress.html">◷ <span>My Progress</span></a>
-  </nav>
-  <div class="sidebar-note"><span>🌷</span><p>Small steps every day lead to big results.</p></div>
-  <p class="sidebar-foot">Made with ♡ for students</p>
-</aside>
-<main class="main">
-  <header class="page-heading"><p class="eyebrow">STUDYHUB WORKSPACE</p><h1>Assignments</h1><p class="muted">Keep every submission and deadline organised.</p></header>
-  <div class="page-content">
-<section class="panel">
-  <form id="assignment-form" class="form-grid">
-    <label class="field wide">Assignment title<input id="assignment-title" type="text" placeholder="e.g. Statistics worksheet" required maxlength="100"></label>
-    <label class="field">Subject<input id="assignment-subject" type="text" placeholder="e.g. Statistics" maxlength="60"></label>
-    <label class="field">Due date<input id="assignment-date" type="date" required></label>
-    <label class="field">Status<select id="assignment-status"><option>Not started</option><option>In progress</option><option>Submitted</option></select></label>
-    <button class="btn" type="submit">＋ Add assignment</button>
-  </form>
-</section>
-<section class="panel">
-  <div class="section-heading"><div><h3>All assignments</h3><p class="muted">Update the status as you work.</p></div><span class="count" id="assignment-count">0 assignments</span></div>
-  <div id="assignments-list" class="item-list"></div>
-</section>
-</div>
-  <footer>© 2026 StudyHub · Your personal study companion</footer>
-</main>
-</div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyHub | Assignments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+    <script src="js/assignments.js" defer></script>
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <a class="brand" href="index.html"><span>✿</span> StudyHub</a>
+        <p class="nav-label">WORKSPACE</p>
+        <nav class="nav">
+          <a class="" href="index.html">⌂ <span>Dashboard</span></a>
+          <a class="" href="tasks.html">✓ <span>My Tasks</span></a>
+          <a class="active" href="assignments.html"
+            >▤ <span>Assignments</span></a
+          >
+          <a class="" href="timetable.html">▦ <span>Timetable</span></a>
+          <a class="" href="progress.html">◷ <span>My Progress</span></a>
+        </nav>
+        <div class="sidebar-note">
+          <span>🌷</span>
+          <p>Small steps every day lead to big results.</p>
+        </div>
+        <p class="sidebar-foot">Made with ♡ for students</p>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">STUDYHUB WORKSPACE</p>
+          <h1>Assignments</h1>
+          <p class="muted">Keep every submission and deadline organised.</p>
+        </header>
+        <div class="page-content">
+          <section class="panel">
+            <form id="assignment-form" class="form-grid">
+              <label class="field wide"
+                >Assignment title<input
+                  id="assignment-title"
+                  type="text"
+                  placeholder="e.g. Statistics worksheet"
+                  required
+                  maxlength="100"
+              /></label>
+              <label class="field"
+                >Subject<input
+                  id="assignment-subject"
+                  type="text"
+                  placeholder="e.g. Statistics"
+                  maxlength="60"
+              /></label>
+              <label class="field"
+                >Due date<input id="assignment-date" type="date" required
+              /></label>
+              <label class="field"
+                >Status<select id="assignment-status">
+                  <option>Not started</option>
+                  <option>In progress</option>
+                  <option>Submitted</option>
+                </select></label
+              >
+              <button class="btn" type="submit">＋ Add assignment</button>
+            </form>
+          </section>
+          <section class="panel">
+            <div class="section-heading">
+              <div>
+                <h3>All assignments</h3>
+                <p class="muted">Update the status as you work.</p>
+              </div>
+              <span class="count" id="assignment-count">0 assignments</span>
+            </div>
+            <div id="assignments-list" class="item-list"></div>
+          </section>
+        </div>
+
+        <footer>
+          © 2026 StudyHub · Your personal study companion
+          <br />
+          <span class="developer-tag">
+            Created & Designed with love by Dhanashree More 💜
+          </span>
+        </footer>
+      </main>
+    </div>
+  </body>
 </html>
